@@ -42,6 +42,7 @@ A beautiful, interactive Christmas-themed To-Do List website built using **HTML,
 ```text
 Demo/
 ├── index.html
+├── test.js
 └── README.md
 ```
 
